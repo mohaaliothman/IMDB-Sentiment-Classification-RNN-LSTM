@@ -1,0 +1,8 @@
+txt
+torch
+datasets
+tqdm
+nltk
+numpy
+pandas
+scikit-learn
